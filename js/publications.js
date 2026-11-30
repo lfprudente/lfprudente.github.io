@@ -6,7 +6,7 @@ const GH = "https://github.com/lfprudente/";
 const ME = "L. F. Prudente";
 
 const PREPRINTS = [
-  { authors: ["L. R. Lucambio Pérez", ME], title: "On the Fletcher-Reeves and Dai-Yuan Conjugate Gradient Methods for Vector Optimization",
+  { authors: ["L. R. Lucambio Pérez", ME], title: "On the Fletcher-Reeves and Dai-Yuan conjugate gradient methods for vector optimization",
     url: "https://arxiv.org/abs/2611.37617", venue: "arXiv:2611.37617", status: "Submitted" },
   { authors: ["F. Babu", "O. P. Ferreira", ME, "J.-C. Yao", "X. Zhao"], title: "Ball-proximal point method on a Hadamard Manifolds",
     url: "https://arxiv.org/abs/2605.03815", venue: "arXiv:2605.03815", status: "Submitted", code: GH + "Broximal" },
