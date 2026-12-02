@@ -8,6 +8,8 @@ const ME = "L. F. Prudente";
 const PREPRINTS = [
   { authors: ["L. R. Lucambio Pérez", ME], title: "On the Fletcher-Reeves and Dai-Yuan conjugate gradient methods for vector optimization",
     url: "https://arxiv.org/abs/2611.37617", venue: "arXiv:2611.37617", status: "Submitted" },
+  { authors: ["E. G. Birgin", "O. P. Ferreira", "G. Haeser", "J. G. Melo", ME], title: "Intrinsic sharp and smooth augmented Lagrangian methods for constrained optimization on Riemannian manifolds",
+    url: "https://arxiv.org/abs/2612.00257", venue: "arXiv:2612.00257", status: "Submitted", code: GH + "Sl1AL" },
   { authors: ["F. Babu", "O. P. Ferreira", ME, "J.-C. Yao", "X. Zhao"], title: "Ball-proximal point method on a Hadamard Manifolds",
     url: "https://arxiv.org/abs/2605.03815", venue: "arXiv:2605.03815", status: "Submitted", code: GH + "Broximal" },
   { authors: ["N. Fazzio", ME, "M. L. Schuverdt"], title: "An active-set method for box-constrained multiobjective optimization",
