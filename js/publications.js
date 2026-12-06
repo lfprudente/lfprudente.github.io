@@ -12,11 +12,11 @@ const PREPRINTS = [
     url: "https://arxiv.org/abs/2612.00257", venue: "arXiv:2612.00257", status: "Submitted", code: GH + "Sl1AL" },
   { authors: ["F. Babu", "O. P. Ferreira", ME, "J.-C. Yao", "X. Zhao"], title: "Ball-proximal point method on a Hadamard Manifolds",
     url: "https://arxiv.org/abs/2605.03815", venue: "arXiv:2605.03815", status: "Submitted", code: GH + "Broximal" },
-  { authors: ["N. Fazzio", ME, "M. L. Schuverdt"], title: "An active-set method for box-constrained multiobjective optimization",
-    url: "https://optimization-online.org/?p=33073", venue: "Optimization Online", status: "Submitted", code: GH + "MAMBO-paper" },
 ];
 
 const JOURNAL = [
+  { year: 2026, status: "To appear", authors: ["N. Fazzio", ME, "M. L. Schuverdt"], title: "An active-set method for box-constrained multiobjective optimization",
+    url: "https://doi.org/10.1007/s10589-026-00858-1", venue: "Computational Optimization and Applications", ref: "", code: GH + "MAMBO-paper" },
   { year: 2026, status: "To appear", authors: ["E. G. Birgin", "O. P. Ferreira", "G. Haeser", "N. Maculan", "L. Mallma Ramirez", ME],
     title: "Smoothing ℓ<sub>1</sub>-exact penalty method for intrinsically constrained Riemannian optimization problems",
     url: "https://doi.org/10.1093/imanum/drag043", venue: "IMA Journal of Numerical Analysis", ref: "", pdf: F + "SmoothingPenalty.pdf", code: GH + "Sl1EPA" },
