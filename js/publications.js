@@ -1,7 +1,7 @@
 // Publication data for the site. To add a paper, copy an entry and edit it.
 // Fields: year, authors, title, url, venue, ref (volume(issue), pages), pdf, code, status.
 
-const F = "https://files.cercomp.ufg.br/weby/up/948/o/";
+const F = "files/";   // PDFs and code archives, hosted in this repository
 const GH = "https://github.com/lfprudente/";
 const ME = "L. F. Prudente";
 
