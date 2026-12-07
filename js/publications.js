@@ -12,14 +12,14 @@ const PREPRINTS = [
     url: "https://arxiv.org/abs/2612.00257", venue: "arXiv:2612.00257", status: "Submitted", code: GH + "Sl1AL" },
   { authors: ["F. Babu", "O. P. Ferreira", ME, "J.-C. Yao", "X. Zhao"], title: "Ball-proximal point method on a Hadamard Manifolds",
     url: "https://arxiv.org/abs/2605.03815", venue: "arXiv:2605.03815", status: "Submitted", code: GH + "Broximal" },
+  { status: "To appear", authors: ["N. Fazzio", ME, "M. L. Schuverdt"], title: "An active-set method for box-constrained multiobjective optimization",
+    url: "https://doi.org/10.1007/s10589-026-00858-1", venue: "Computational Optimization and Applications", ref: "", pdf: F + "ActiveSetBoxMOP.pdf", code: GH + "MAMBO-paper" },
+  { status: "To appear", authors: ["E. G. Birgin", "O. P. Ferreira", "G. Haeser", "N. Maculan", "L. Mallma Ramirez", ME],
+    title: "Smoothing ℓ<sub>1</sub>-exact penalty method for intrinsically constrained Riemannian optimization problems",
+    url: "https://doi.org/10.1093/imanum/drag043", venue: "IMA Journal of Numerical Analysis", ref: "", pdf: F + "SmoothingPenalty.pdf", code: GH + "Sl1EPA" },
 ];
 
 const JOURNAL = [
-  { year: 2026, status: "To appear", authors: ["N. Fazzio", ME, "M. L. Schuverdt"], title: "An active-set method for box-constrained multiobjective optimization",
-    url: "https://doi.org/10.1007/s10589-026-00858-1", venue: "Computational Optimization and Applications", ref: "", pdf: F + "ActiveSetBoxMOP.pdf", code: GH + "MAMBO-paper" },
-  { year: 2026, status: "To appear", authors: ["E. G. Birgin", "O. P. Ferreira", "G. Haeser", "N. Maculan", "L. Mallma Ramirez", ME],
-    title: "Smoothing ℓ<sub>1</sub>-exact penalty method for intrinsically constrained Riemannian optimization problems",
-    url: "https://doi.org/10.1093/imanum/drag043", venue: "IMA Journal of Numerical Analysis", ref: "", pdf: F + "SmoothingPenalty.pdf", code: GH + "Sl1EPA" },
   { year: 2026, authors: ["N. Fazzio", ME, "M. L. Schuverdt"], title: "The projected gradient direction in vector optimization: continuity and dual characterization",
     url: "https://doi.org/10.1007/s40314-025-03611-2", venue: "Computational and Applied Mathematics", ref: "45, 261", pdf: F + "continuity.pdf" },
   { year: 2026, authors: ["R. Andreani", "K. R. Couto", "O. P. Ferreira", "G. Haeser", ME], title: "Global convergence of an augmented Lagrangian method for nonlinear programming via Riemannian optimization",
